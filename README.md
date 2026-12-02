@@ -3,6 +3,17 @@
 An end-to-end analytics project on the *Sample Superstore* retail dataset. It covers data cleaning, a normalized SQL schema, exploratory analysis in Python, a formula-driven Excel dashboard, an interactive HTML dashboard, and pricing recommendations. It answers one question: **where does this retailer make money, and where do discounts destroy it?**
 
 > Featured in my portfolio as **Superstore Insights** (Analytics, 2026).
+>
+> ## 📊 Live Dashboard
+
+> [!IMPORTANT]
+> **To open the dashboard:** copy the link below and paste it into Chrome.
+
+```
+https://jlanalystdev.github.io/Superstore-Dataset/Dashboard/Superstore_Dashboard.html
+```
+
+Or click here: [**Open the Superstore Dashboard**](https://jlanalystdev.github.io/Superstore-Dataset/Dashboard/Superstore_Dashboard.html)
 
 ---
 
